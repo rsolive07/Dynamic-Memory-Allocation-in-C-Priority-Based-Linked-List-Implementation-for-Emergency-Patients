@@ -1,0 +1,2 @@
+# Dynamic-Memory-Allocation-in-C-Priority-Based-Linked-List-Implementation-for-Emergency-Patients
+A C-based Emergency Patient Management System using dynamic memory (`malloc()`/`free()`) and a priority-sorted singly linked list to eliminate array limits and memory waste. It keeps patients ordered by urgency (CRITICAL, MODERATE, LOW) while preserving arrival order for ties, registration, search, updates, discharge, and full memory cleanup.
