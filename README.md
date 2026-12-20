@@ -12,6 +12,7 @@ A C-based Emergency Patient Management System using dynamic memory allocation (`
 - Institution: Geethanjali College of Engineering and Technology (Autonomous), Hyderabad
 
 ---
+Live Prototype: https://nityapeddagouni-ship-it.github.io/emergency-patient-management/
 
 ## 🚨 Priority Levels & Node Structure
 Each patient is stored as a dynamically allocated `struct Patient` node on the heap containing `id`, `name`, `priority`, and a `next` pointer.
